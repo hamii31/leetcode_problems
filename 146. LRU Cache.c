@@ -1,7 +1,7 @@
 #include <limits.h>
 #include <string.h>
 #define KEYS_COUNT 10001 // max num of keys
-// custom Map struct
+// custom Map struct (TO-DO: Re-implement the array as a linked list for efficiency) 
 typedef struct {
     int size; // current number of k-v pairs
     int values[KEYS_COUNT]; // key-value array (the keys are the indexes)
